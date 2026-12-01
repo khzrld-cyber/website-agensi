@@ -1,23 +1,17 @@
 # Website Agensi BrightPlay Studio
 
-Website ini memperkenalkan BrightPlay Studio, menampilkan game, dan menyediakan pilihan paket pembuatan game.
+Website BrightPlay Studio menampilkan game, pilihan paket, dan kalkulator harga.
 
-## Fitur
+## File
 
-- Daftar game yang ditampilkan dengan looping.
-- Pilihan paket Basic, Standard, Premium, dan VIP.
-- Kalkulator untuk menghitung harga paket.
-- Tombol tema terang dan gelap.
-- Tampilan yang menyesuaikan layar HP dan komputer.
+- `Website Agensi BrightPlay Studio.html` — halaman utama website.
+- `Website Agensi BrightPlay Studio (Bantuan AI).html` — file project dengan keterangan bantuan AI.
+- `index.html` — pengarah agar halaman utama tetap terbuka dari alamat GitHub Pages.
 
-## Teknologi
+## Teknologi dan fitur
 
-HTML, CSS, dan JavaScript.
+Dibuat dengan HTML, CSS, dan JavaScript. Fiturnya meliputi daftar game, kalkulator paket, serta tema terang dan gelap.
 
 ## Bantuan AI
 
-Saya menggunakan bantuan AI untuk mendapatkan saran desain dan memahami serta merapikan kode. Saya juga menyesuaikan isi website dengan ide BrightPlay Studio.
-
-## Cara melihat website
-
-Buka file `index.html` menggunakan browser.
+AI membantu memberi saran desain dan membantu saya memahami serta merapikan kode. Isi dan ide website saya sesuaikan untuk BrightPlay Studio.
